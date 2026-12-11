@@ -1,0 +1,16 @@
+# 运行时数据与敏感信息（配置、数据库、证书私钥、授权文件等）
+/shared/
+/tmp/
+/pack-output/
+
+# 第三方依赖
+node_modules/
+releases/*/node_modules/
+
+# 前端构建产物
+releases/*/dist/
+
+# 日志
+*.log
+logs/
+releases/*/logs/

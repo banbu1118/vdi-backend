@@ -1,0 +1,12 @@
+{
+  "name": "opendesk-project-root",
+  "private": true,
+  "description": "Command entry only (no version of its own). The real app version lives in current/package.json.",
+  "scripts": {
+    "pack": "bash scripts/pack.sh --src current",
+    "deploy": "bash scripts/deploy.sh",
+    "rollback": "bash scripts/rollback.sh",
+    "reset-admin": "cd current && node scripts/reset-admin.js",
+    "reset-data": "bash scripts/reset-data.sh"
+  }
+}
